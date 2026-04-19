@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-bengali: "Hind Siliguri", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-kalpurush: "Kalpurush", 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg-main: #FAFAFA; /* Off-white pleasant background */
+    --text-main: #333333; /* Soft rich dark gray */
+    --text-muted: #666666; /* Muted gray for secondary text */
+    
+    /* 3 Pleasing solid colors without gradients */
+    --card-1: #E8F1F2; /* Soft Cool Gray-Blue */
+    --card-2: #F3E8E6; /* Soft Warm Blush */
+    --card-3: #E6F0E9; /* Soft Pale Sage Green */
+
+    --border-color: rgba(0, 0, 0, 0.04);
+    --shadow-main: 0 4px 15px -3px rgba(0, 0, 0, 0.05);
+  }
+  
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Custom checkbox styles */
+  .custom-checkbox {
+    appearance: none;
+    background-color: #FFFFFF;
+    margin: 0;
+    font: inherit;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #A0A0A0;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .custom-checkbox:hover {
+    border-color: var(--text-main);
+  }
+
+  .custom-checkbox:checked {
+    border-color: var(--text-main);
+    background: var(--text-main);
+  }
+
+  .custom-checkbox:checked::after {
+    content: "✓";
+    font-size: 14px;
+    color: #FFFFFF;
+  }
+}
